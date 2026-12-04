@@ -1,6 +1,6 @@
 # 🩸 LifeLink – Local Blood Donor Finder
 
-LifeLink is a Java-based desktop application designed to bridge the gap between blood donors and people in need of blood. It provides a centralized platform where seekers can raise blood requests and donors can find compatible requests, express their willingness to donate, and coordinate directly with seekers.
+LifeLink is a JavaFX-based desktop application designed to bridge the gap between blood donors and people in need of blood. It provides a centralized platform where seekers can raise blood requests and donors can find compatible requests, express their willingness to donate, and coordinate directly with seekers.
 
 The application aims to make blood donation coordination more accessible, organized, and efficient, especially during urgent medical situations. It manages the complete request lifecycle, from creating a blood request to donor selection and fulfillment.
 
